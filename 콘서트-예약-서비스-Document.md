@@ -5,7 +5,7 @@
 
 3. 🔗[시퀀스 다이어그램](https://github.com/Yeon6v6/HH99-ConcertReservation/issues/22#issue-2763946831)
 
-4. <a href="https://github.com/user-attachments/assets/52123c11-1ff3-47a9-9e88-933fd6bc8702" target="_blank">🔗[ERD]</a>
+4. 🔗[ERD](https://github.com/user-attachments/assets/52123c11-1ff3-47a9-9e88-933fd6bc8702)
 
 5. 🔗[API 명세](https://cheese-2.gitbook.io/hh-crs/)
 6. [Mock API(PR)](#라이선스)  

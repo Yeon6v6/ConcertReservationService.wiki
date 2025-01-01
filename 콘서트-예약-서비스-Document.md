@@ -1,7 +1,7 @@
 ## **목차**
 1. 🔗[프로젝트 마일스톤](https://github.com/users/Yeon6v6/projects/2/views/1)
 
-2. 🔗[플로우차트](https://github.com/Yeon6v6/HH99-ConcertReservation/wiki/%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%B0%A8%ED%8A%B8)
+2. 🔗[플로우차트](https://github.com/user-attachments/assets/9f9c98be-0f0b-4cdc-ab84-12518a3ba63e)
 
 3. 🔗[시퀀스 다이어그램](https://github.com/Yeon6v6/HH99-ConcertReservation/issues/22#issue-2763946831)
 
